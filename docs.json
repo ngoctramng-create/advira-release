@@ -1,14 +1,14 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-11-30T03:38:20",
+  "time": "2026-11-30T12:27:26",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-30-11-2026.pdf",
-    "title": "Hướng dẫn bản cập nhật 30/11/2026: video không đứng hình, phụ đề karaoke, cảnh cuối nối vòng, tìm kênh mẫu",
-    "desc": "Bộ luật chuẩn giúp video chuyển động liên tục, không đứng hình quá lâu; phụ đề karaoke chạy theo lời; cảnh cuối nối vòng về cảnh đầu; hook bán hàng mạnh hơn khi tạo, clone, scale video; Xây kênh tự tìm kênh mẫu đang lên; âm thanh hết báo lỗi chạm đỉnh oan.",
+    "title": "Hướng dẫn bản cập nhật 30/11/2026: video không đứng hình, karaoke, nối vòng, chấm hook, lớp chuyển động, gói đăng YouTub",
+    "desc": "Bộ luật chuẩn giúp video chuyển động liên tục; phụ đề karaoke; cảnh cuối nối vòng; hook bán hàng mạnh hơn và chấm hook bằng code; lớp chuyển động chép đúng nhịp video gốc, khung cuối, tự dựng lại clip đứng hình; gói đăng riêng cho YouTube Shorts và Instagram; Xây kênh tự tìm kênh mẫu.",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-30-11-2026.pdf",
-    "size": 105124,
+    "size": 112821,
     "date": "2026-11-30T03:38:20",
     "eds": [
      "PRO",
@@ -244,18 +244,18 @@
     ]
    }
   ],
-  "sig": "KyHrQszx9hWXzPm50Dh6Nol9XL0ZIlUkSpZL6BBapTChRjlIZNNAJqoXJyXvQlFO6p_6RSALa2U5C2Zd6hHMCw"
+  "sig": "qavQHMAHnR8SAG5Oz-dghPq8fG7xgfKKx4IRvHtB3y_B7VOMl6ibpdf1lw5phZiZKy8O9qqCjUDQlAlivJR4DQ"
  },
  {
   "ed": "Mini",
-  "time": "2026-11-30T03:38:20",
+  "time": "2026-11-30T12:27:26",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-30-11-2026.pdf",
-    "title": "Hướng dẫn bản cập nhật 30/11/2026: video không đứng hình, phụ đề karaoke, cảnh cuối nối vòng, tìm kênh mẫu",
-    "desc": "Bộ luật chuẩn giúp video chuyển động liên tục, không đứng hình quá lâu; phụ đề karaoke chạy theo lời; cảnh cuối nối vòng về cảnh đầu; hook bán hàng mạnh hơn khi tạo, clone, scale video; Xây kênh tự tìm kênh mẫu đang lên; âm thanh hết báo lỗi chạm đỉnh oan.",
+    "title": "Hướng dẫn bản cập nhật 30/11/2026: video không đứng hình, karaoke, nối vòng, chấm hook, lớp chuyển động, gói đăng YouTub",
+    "desc": "Bộ luật chuẩn giúp video chuyển động liên tục; phụ đề karaoke; cảnh cuối nối vòng; hook bán hàng mạnh hơn và chấm hook bằng code; lớp chuyển động chép đúng nhịp video gốc, khung cuối, tự dựng lại clip đứng hình; gói đăng riêng cho YouTube Shorts và Instagram; Xây kênh tự tìm kênh mẫu.",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-30-11-2026.pdf",
-    "size": 105124,
+    "size": 112821,
     "date": "2026-11-30T03:38:20",
     "eds": [
      "PRO",
@@ -491,18 +491,18 @@
     ]
    }
   ],
-  "sig": "EhHxIE_DuyNySsMo9g18OFkeMQ-2dyGKAx93as7OJ2NimCmeJpMmGAcH78KEntO_zWt3bA4xQ-Skq0S2oP5wBA"
+  "sig": "rmaeZsNbVsCO55ng2OBxy4vkjKUsHfUwwHbEu2AR4jrzpm_mgWhLwgJBC0zk38XBZodjDCOx95DYX2IMvDTVAQ"
  },
  {
   "ed": "API",
-  "time": "2026-11-30T03:38:20",
+  "time": "2026-11-30T12:27:26",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-30-11-2026.pdf",
-    "title": "Hướng dẫn bản cập nhật 30/11/2026: video không đứng hình, phụ đề karaoke, cảnh cuối nối vòng, tìm kênh mẫu",
-    "desc": "Bộ luật chuẩn giúp video chuyển động liên tục, không đứng hình quá lâu; phụ đề karaoke chạy theo lời; cảnh cuối nối vòng về cảnh đầu; hook bán hàng mạnh hơn khi tạo, clone, scale video; Xây kênh tự tìm kênh mẫu đang lên; âm thanh hết báo lỗi chạm đỉnh oan.",
+    "title": "Hướng dẫn bản cập nhật 30/11/2026: video không đứng hình, karaoke, nối vòng, chấm hook, lớp chuyển động, gói đăng YouTub",
+    "desc": "Bộ luật chuẩn giúp video chuyển động liên tục; phụ đề karaoke; cảnh cuối nối vòng; hook bán hàng mạnh hơn và chấm hook bằng code; lớp chuyển động chép đúng nhịp video gốc, khung cuối, tự dựng lại clip đứng hình; gói đăng riêng cho YouTube Shorts và Instagram; Xây kênh tự tìm kênh mẫu.",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-30-11-2026.pdf",
-    "size": 105124,
+    "size": 112821,
     "date": "2026-11-30T03:38:20",
     "eds": [
      "PRO",
@@ -738,6 +738,6 @@
     ]
    }
   ],
-  "sig": "81dB35JBLPQXhY0wFm_ZbCA2ARERe_1JE0efzCXqYsFXy2MrsM2wtI1zY4fuc2Sna3emPHUUVMlq8UI4YZbYBA"
+  "sig": "4Z4o4mpFfGHS7m6W-RAaO2behWrVTB3TlUPWEEivGf3yTAwoC-luWMxNqKDFD65kGQCtymWo59hiMtak2yjZCQ"
  }
 ]
