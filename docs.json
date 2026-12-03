@@ -1,7 +1,7 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-12-04T01:19:36",
+  "time": "2026-12-04T01:24:57",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
@@ -21,7 +21,7 @@
     "title": "Hướng dẫn Nối BM tự động và tạo token",
     "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "size": 201914,
+    "size": 203994,
     "date": "2026-12-03T23:49:36",
     "eds": [
      "PRO",
@@ -293,11 +293,11 @@
     ]
    }
   ],
-  "sig": "-6FcEfbdPdJIIbQoMGL7ViJFSwXDS1eSAr_sIuvdUx8DRNWNCgoWuA7bDo-aN78gerwsyrXoSoTK6lyIM-zOBg"
+  "sig": "-Qt62upWs3k03orD8gQ6HuJExbpzGfyf2trUIHwg7vZl1uAZA1Bw8uIV1yTGlSZBfOS3mBJRik--PaFHgkbWCQ"
  },
  {
   "ed": "Mini",
-  "time": "2026-12-04T01:19:36",
+  "time": "2026-12-04T01:24:57",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
@@ -317,7 +317,7 @@
     "title": "Hướng dẫn Nối BM tự động và tạo token",
     "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "size": 201914,
+    "size": 203994,
     "date": "2026-12-03T23:49:36",
     "eds": [
      "PRO",
@@ -589,11 +589,11 @@
     ]
    }
   ],
-  "sig": "pkGSFFNMfKqcyzPgX1e2Z5FeOvkaJEcFvqaaMcCDYW60WC6kP1izGy-hh69h6bfswMBr9rdKC2FEiV5ZMEGpCw"
+  "sig": "DhyuW5e9CgNMzxllXDcZslc-jhPk4o4sFXONpbAXwkKS-dfvbWUm7vz8KZXHTWIpMnHdXFaEdgY-qntDkVgYCw"
  },
  {
   "ed": "API",
-  "time": "2026-12-04T01:19:36",
+  "time": "2026-12-04T01:24:57",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
@@ -613,7 +613,7 @@
     "title": "Hướng dẫn Nối BM tự động và tạo token",
     "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "size": 201914,
+    "size": 203994,
     "date": "2026-12-03T23:49:36",
     "eds": [
      "PRO",
@@ -885,6 +885,6 @@
     ]
    }
   ],
-  "sig": "P6-mGaW3w3qmRBNRzAOdYEpI642QT1s0vesGVZQQYwXKiig03OwKCCqF6eJ9Uiv382KhWdGI1SHphVm99-utBw"
+  "sig": "2dgkVxUj-_ilDAgrKX2ryjxckoJTeVlM6Sp4UROg16qlZMcLvZUxozUEdgmLLYHCRXnm4SIO0t9f5ekL2D9XAQ"
  }
 ]
