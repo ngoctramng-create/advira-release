@@ -1,8 +1,21 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-12-03T15:27:22",
+  "time": "2026-12-03T23:49:36",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
+    "title": "Hướng dẫn Nối BM tự động và tạo token",
+    "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
+    "size": 201914,
+    "date": "2026-12-03T23:49:36",
+    "eds": [
+     "PRO",
+     "MINI",
+     "API"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
     "title": "Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
@@ -267,12 +280,25 @@
     ]
    }
   ],
-  "sig": "HslC086Fe8ucdnWRSCRqYw1PB_CWhl-ei7ZhU6BW3FwtXUMeM3ikqcuAPx002eeWeH0RG3xZD3b9hgpMxs6CCg"
+  "sig": "MHBWomh_E2MuYrz5T_c6xE4Bh0gk7h8DSQgWbx32BQEopw63ptUS5enI4QV43k7xF5GK6-4UW13Ltmc5gG3BAQ"
  },
  {
   "ed": "Mini",
-  "time": "2026-12-03T15:27:22",
+  "time": "2026-12-03T23:49:36",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
+    "title": "Hướng dẫn Nối BM tự động và tạo token",
+    "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
+    "size": 201914,
+    "date": "2026-12-03T23:49:36",
+    "eds": [
+     "PRO",
+     "MINI",
+     "API"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
     "title": "Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
@@ -537,12 +563,25 @@
     ]
    }
   ],
-  "sig": "Mk10v8DiTTfvNSAwb5x1RlCMEMJ7pogTB8KdT_wLZl47oMfYLxbOeT1bC_xScYYgb29PbTa1r0aQuP0AxtkSDw"
+  "sig": "HX4PPNe8Sv6KFia49zbciAJorvKLhE9sp4EAwvH1DAgqTB8w89H8DPxGKN6iJ8Sv17_OUM2zieL0gwYqTmBnDw"
  },
  {
   "ed": "API",
-  "time": "2026-12-03T15:27:22",
+  "time": "2026-12-03T23:49:36",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
+    "title": "Hướng dẫn Nối BM tự động và tạo token",
+    "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
+    "size": 201914,
+    "date": "2026-12-03T23:49:36",
+    "eds": [
+     "PRO",
+     "MINI",
+     "API"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
     "title": "Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
@@ -807,6 +846,6 @@
     ]
    }
   ],
-  "sig": "ScEwS3sjvCH46LdZsUJTRFwIbT2DqInRC8YN_bUTxamZmbHfYsAd3U0Rv8rLGyV-JViO5bIIoAYohKA6A8ppBw"
+  "sig": "I_R5ZQO79pMjE_t3kknh_MHy11SzAAvzsHwX7QxjZfuFCzK6ljYFa5kIxGWHtyN7N7hIQVwVhOUZhDyS-d-0Cg"
  }
 ]
