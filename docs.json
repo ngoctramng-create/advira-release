@@ -1,8 +1,44 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-11-30T21:16:57",
+  "time": "2026-12-03T15:27:22",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
+    "title": "Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
+    "desc": "Có ảnh chụp màn hình. Ra-đa 4 nguồn thêm tab Tình báo (mẫu nóng, vòng đời mẫu, nhịp thị trường, soi đối thủ, ADN mẫu, cơ hội từ khoá, báo cáo tuần) và tab E-commerce (soi landing và ưu đãi, hook 3 giây đầu, dòng thời gian đối thủ, ma trận nước, brief AI, bản địa hoá). Công Xưởng tự Reset Muse khi lỗi liên tiếp. Trang Bảo mật: khoá key bằng mã hoá Windows, nhật ký thao tác, xoá sạch dữ liệu nhạy cảm.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
+    "size": 3431096,
+    "date": "2026-12-03T15:27:02",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
+   {
+    "id": "ADVIRA-Giao-trinh-Hoc-vien-3.0-12-2026.pdf",
+    "title": "Giáo trình Học viện ADVIRA 3.0 (12/2026)",
+    "desc": "Viết lại từ đầu theo lộ trình 6 cấp, 52 bài: khởi động, nền tảng, cài đặt một lần, vòng việc chính Tìm Hiểu Làm Phủ Đo, tự động hoá, quy trình kiếm tiền có ví dụ.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Giao-trinh-Hoc-vien-3.0-12-2026.pdf",
+    "size": 719472,
+    "date": "2026-12-01T07:58:14",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
+   {
+    "id": "ADVIRA-Huong-dan-su-dung-01-12-2026.pdf",
+    "title": "Hướng dẫn sử dụng đầy đủ (01/12/2026)",
+    "desc": "Tài liệu chính, có ảnh chụp màn hình. Giao diện một màn chính (thanh tab, chân menu có Trợ lý và nút khởi động lại), cài đặt ban đầu, Proxy xoay, Kết nối Claude / Codex, quét bằng 2 key ScrapeCreators + Apify (Ra-đa 4 nguồn), Tiếp thị liên kết (Amazon, TikTok Shop, Shopee VN), từng nhóm menu, bot Telegram, lưu ý làm video và đăng bài, lỗi thường gặp. Dùng chung PRO và Mini.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-su-dung-01-12-2026.pdf",
+    "size": 1966457,
+    "date": "2026-12-01T07:56:31",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-Ket-noi-Claude-PRO.pdf",
     "title": "Hướng dẫn Kết nối Claude (bản PRO): ra lệnh cho ADVIRA bằng lời",
@@ -195,36 +231,12 @@
     ]
    },
    {
-    "id": "ADVIRA-Huong-dan-day-du-20-11-2026.pdf",
-    "title": "Hướng dẫn sử dụng đầy đủ (20/11/2026)",
-    "desc": "Tài liệu chính. Viết theo giao diện 9 nhóm, dùng chung PRO và Mini: cài đặt, kích hoạt, cài đặt ban đầu, từng nhóm menu, bot Telegram, lưu ý làm video và đăng bài, lỗi thường gặp.",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-day-du-20-11-2026.pdf",
-    "size": 330209,
-    "date": "2026-11-20T23:01:34",
-    "eds": [
-     "PRO",
-     "MINI"
-    ]
-   },
-   {
     "id": "ADVIRA-Huong-dan-chuyen-app-Meta-sang-Chinh-thuc.pdf",
     "title": "Chuyển app Meta sang chế độ Chính thức",
     "desc": "Bài đăng thành công mà người khác không thấy: cách chuyển app Meta từ chế độ phát triển sang chính thức.",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-chuyen-app-Meta-sang-Chinh-thuc.pdf",
     "size": 990398,
     "date": "2026-11-19T12:00:19",
-    "eds": [
-     "PRO",
-     "MINI"
-    ]
-   },
-   {
-    "id": "ADVIRA-Giao-trinh-Hoc-vien-11-2026.pdf",
-    "title": "Giáo trình Học viện ADVIRA",
-    "desc": "Lộ trình học từng bước cho người mới.",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Giao-trinh-Hoc-vien-11-2026.pdf",
-    "size": 1966107,
-    "date": "2026-11-15T23:39:36",
     "eds": [
      "PRO",
      "MINI"
@@ -255,12 +267,48 @@
     ]
    }
   ],
-  "sig": "wtItWXRbZzEW7VHuv1-nzBqD_AtFI14H1eeL7_eOoBr8MnWYV5jghvkUUVtgC7EREhXrzq-Pqs1tQ_EHgHQzAg"
+  "sig": "HslC086Fe8ucdnWRSCRqYw1PB_CWhl-ei7ZhU6BW3FwtXUMeM3ikqcuAPx002eeWeH0RG3xZD3b9hgpMxs6CCg"
  },
  {
   "ed": "Mini",
-  "time": "2026-11-30T21:16:57",
+  "time": "2026-12-03T15:27:22",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
+    "title": "Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
+    "desc": "Có ảnh chụp màn hình. Ra-đa 4 nguồn thêm tab Tình báo (mẫu nóng, vòng đời mẫu, nhịp thị trường, soi đối thủ, ADN mẫu, cơ hội từ khoá, báo cáo tuần) và tab E-commerce (soi landing và ưu đãi, hook 3 giây đầu, dòng thời gian đối thủ, ma trận nước, brief AI, bản địa hoá). Công Xưởng tự Reset Muse khi lỗi liên tiếp. Trang Bảo mật: khoá key bằng mã hoá Windows, nhật ký thao tác, xoá sạch dữ liệu nhạy cảm.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
+    "size": 3431096,
+    "date": "2026-12-03T15:27:02",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
+   {
+    "id": "ADVIRA-Giao-trinh-Hoc-vien-3.0-12-2026.pdf",
+    "title": "Giáo trình Học viện ADVIRA 3.0 (12/2026)",
+    "desc": "Viết lại từ đầu theo lộ trình 6 cấp, 52 bài: khởi động, nền tảng, cài đặt một lần, vòng việc chính Tìm Hiểu Làm Phủ Đo, tự động hoá, quy trình kiếm tiền có ví dụ.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Giao-trinh-Hoc-vien-3.0-12-2026.pdf",
+    "size": 719472,
+    "date": "2026-12-01T07:58:14",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
+   {
+    "id": "ADVIRA-Huong-dan-su-dung-01-12-2026.pdf",
+    "title": "Hướng dẫn sử dụng đầy đủ (01/12/2026)",
+    "desc": "Tài liệu chính, có ảnh chụp màn hình. Giao diện một màn chính (thanh tab, chân menu có Trợ lý và nút khởi động lại), cài đặt ban đầu, Proxy xoay, Kết nối Claude / Codex, quét bằng 2 key ScrapeCreators + Apify (Ra-đa 4 nguồn), Tiếp thị liên kết (Amazon, TikTok Shop, Shopee VN), từng nhóm menu, bot Telegram, lưu ý làm video và đăng bài, lỗi thường gặp. Dùng chung PRO và Mini.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-su-dung-01-12-2026.pdf",
+    "size": 1966457,
+    "date": "2026-12-01T07:56:31",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-Ket-noi-Claude-PRO.pdf",
     "title": "Hướng dẫn Kết nối Claude (bản PRO): ra lệnh cho ADVIRA bằng lời",
@@ -453,36 +501,12 @@
     ]
    },
    {
-    "id": "ADVIRA-Huong-dan-day-du-20-11-2026.pdf",
-    "title": "Hướng dẫn sử dụng đầy đủ (20/11/2026)",
-    "desc": "Tài liệu chính. Viết theo giao diện 9 nhóm, dùng chung PRO và Mini: cài đặt, kích hoạt, cài đặt ban đầu, từng nhóm menu, bot Telegram, lưu ý làm video và đăng bài, lỗi thường gặp.",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-day-du-20-11-2026.pdf",
-    "size": 330209,
-    "date": "2026-11-20T23:01:34",
-    "eds": [
-     "PRO",
-     "MINI"
-    ]
-   },
-   {
     "id": "ADVIRA-Huong-dan-chuyen-app-Meta-sang-Chinh-thuc.pdf",
     "title": "Chuyển app Meta sang chế độ Chính thức",
     "desc": "Bài đăng thành công mà người khác không thấy: cách chuyển app Meta từ chế độ phát triển sang chính thức.",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-chuyen-app-Meta-sang-Chinh-thuc.pdf",
     "size": 990398,
     "date": "2026-11-19T12:00:19",
-    "eds": [
-     "PRO",
-     "MINI"
-    ]
-   },
-   {
-    "id": "ADVIRA-Giao-trinh-Hoc-vien-11-2026.pdf",
-    "title": "Giáo trình Học viện ADVIRA",
-    "desc": "Lộ trình học từng bước cho người mới.",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Giao-trinh-Hoc-vien-11-2026.pdf",
-    "size": 1966107,
-    "date": "2026-11-15T23:39:36",
     "eds": [
      "PRO",
      "MINI"
@@ -513,12 +537,48 @@
     ]
    }
   ],
-  "sig": "aWtEBMZsFU-cNWcuMJf7TtK7lg-2i2T3O6p8QaAfyTeaTU_kydMKHQAmKxfapJe6jTWejFZkfa_HGEd7zTs4Cw"
+  "sig": "Mk10v8DiTTfvNSAwb5x1RlCMEMJ7pogTB8KdT_wLZl47oMfYLxbOeT1bC_xScYYgb29PbTa1r0aQuP0AxtkSDw"
  },
  {
   "ed": "API",
-  "time": "2026-11-30T21:16:57",
+  "time": "2026-12-03T15:27:22",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
+    "title": "Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
+    "desc": "Có ảnh chụp màn hình. Ra-đa 4 nguồn thêm tab Tình báo (mẫu nóng, vòng đời mẫu, nhịp thị trường, soi đối thủ, ADN mẫu, cơ hội từ khoá, báo cáo tuần) và tab E-commerce (soi landing và ưu đãi, hook 3 giây đầu, dòng thời gian đối thủ, ma trận nước, brief AI, bản địa hoá). Công Xưởng tự Reset Muse khi lỗi liên tiếp. Trang Bảo mật: khoá key bằng mã hoá Windows, nhật ký thao tác, xoá sạch dữ liệu nhạy cảm.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
+    "size": 3431096,
+    "date": "2026-12-03T15:27:02",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
+   {
+    "id": "ADVIRA-Giao-trinh-Hoc-vien-3.0-12-2026.pdf",
+    "title": "Giáo trình Học viện ADVIRA 3.0 (12/2026)",
+    "desc": "Viết lại từ đầu theo lộ trình 6 cấp, 52 bài: khởi động, nền tảng, cài đặt một lần, vòng việc chính Tìm Hiểu Làm Phủ Đo, tự động hoá, quy trình kiếm tiền có ví dụ.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Giao-trinh-Hoc-vien-3.0-12-2026.pdf",
+    "size": 719472,
+    "date": "2026-12-01T07:58:14",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
+   {
+    "id": "ADVIRA-Huong-dan-su-dung-01-12-2026.pdf",
+    "title": "Hướng dẫn sử dụng đầy đủ (01/12/2026)",
+    "desc": "Tài liệu chính, có ảnh chụp màn hình. Giao diện một màn chính (thanh tab, chân menu có Trợ lý và nút khởi động lại), cài đặt ban đầu, Proxy xoay, Kết nối Claude / Codex, quét bằng 2 key ScrapeCreators + Apify (Ra-đa 4 nguồn), Tiếp thị liên kết (Amazon, TikTok Shop, Shopee VN), từng nhóm menu, bot Telegram, lưu ý làm video và đăng bài, lỗi thường gặp. Dùng chung PRO và Mini.",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-su-dung-01-12-2026.pdf",
+    "size": 1966457,
+    "date": "2026-12-01T07:56:31",
+    "eds": [
+     "PRO",
+     "MINI"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-Ket-noi-Claude-PRO.pdf",
     "title": "Hướng dẫn Kết nối Claude (bản PRO): ra lệnh cho ADVIRA bằng lời",
@@ -711,36 +771,12 @@
     ]
    },
    {
-    "id": "ADVIRA-Huong-dan-day-du-20-11-2026.pdf",
-    "title": "Hướng dẫn sử dụng đầy đủ (20/11/2026)",
-    "desc": "Tài liệu chính. Viết theo giao diện 9 nhóm, dùng chung PRO và Mini: cài đặt, kích hoạt, cài đặt ban đầu, từng nhóm menu, bot Telegram, lưu ý làm video và đăng bài, lỗi thường gặp.",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-day-du-20-11-2026.pdf",
-    "size": 330209,
-    "date": "2026-11-20T23:01:34",
-    "eds": [
-     "PRO",
-     "MINI"
-    ]
-   },
-   {
     "id": "ADVIRA-Huong-dan-chuyen-app-Meta-sang-Chinh-thuc.pdf",
     "title": "Chuyển app Meta sang chế độ Chính thức",
     "desc": "Bài đăng thành công mà người khác không thấy: cách chuyển app Meta từ chế độ phát triển sang chính thức.",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-chuyen-app-Meta-sang-Chinh-thuc.pdf",
     "size": 990398,
     "date": "2026-11-19T12:00:19",
-    "eds": [
-     "PRO",
-     "MINI"
-    ]
-   },
-   {
-    "id": "ADVIRA-Giao-trinh-Hoc-vien-11-2026.pdf",
-    "title": "Giáo trình Học viện ADVIRA",
-    "desc": "Lộ trình học từng bước cho người mới.",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Giao-trinh-Hoc-vien-11-2026.pdf",
-    "size": 1966107,
-    "date": "2026-11-15T23:39:36",
     "eds": [
      "PRO",
      "MINI"
@@ -771,6 +807,6 @@
     ]
    }
   ],
-  "sig": "OMLRVLaAVmayu_lliIWL63-qkjPvQtrT58yT4UkjZyhL5OHvCyNJHgu-7P290SSi7d70dnKoAfXfN_Dv_YEbBg"
+  "sig": "ScEwS3sjvCH46LdZsUJTRFwIbT2DqInRC8YN_bUTxamZmbHfYsAd3U0Rv8rLGyV-JViO5bIIoAYohKA6A8ppBw"
  }
 ]
