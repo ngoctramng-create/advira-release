@@ -1,7 +1,7 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-12-03T23:49:36",
+  "time": "2026-12-03T23:52:20",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
@@ -280,11 +280,11 @@
     ]
    }
   ],
-  "sig": "MHBWomh_E2MuYrz5T_c6xE4Bh0gk7h8DSQgWbx32BQEopw63ptUS5enI4QV43k7xF5GK6-4UW13Ltmc5gG3BAQ"
+  "sig": "5zzQDP7afzUNyE6Xe6apW-zEZae6443p7i_Wmf0e-Rp2mV351s7M5rXioucUDH4CfMhAno24giFw16QiiEJ1Dw"
  },
  {
   "ed": "Mini",
-  "time": "2026-12-03T23:49:36",
+  "time": "2026-12-03T23:52:20",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
@@ -563,11 +563,11 @@
     ]
    }
   ],
-  "sig": "HX4PPNe8Sv6KFia49zbciAJorvKLhE9sp4EAwvH1DAgqTB8w89H8DPxGKN6iJ8Sv17_OUM2zieL0gwYqTmBnDw"
+  "sig": "h2G4iDmxpXGkj3XtDiQivaQ4iR3Iw4gbEpEOElN8o6dLhmS1l3HwA0JxxXKK7V4lMv-uRefr9Ys8mRdalltXDQ"
  },
  {
   "ed": "API",
-  "time": "2026-12-03T23:49:36",
+  "time": "2026-12-03T23:52:20",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
@@ -846,6 +846,6 @@
     ]
    }
   ],
-  "sig": "I_R5ZQO79pMjE_t3kknh_MHy11SzAAvzsHwX7QxjZfuFCzK6ljYFa5kIxGWHtyN7N7hIQVwVhOUZhDyS-d-0Cg"
+  "sig": "dknyPTN42UhpTIcCsBR98vZztUvUfue6hoKtkl676dpwablevOippcuhLGkYxWeIeSYsf_KB5wTnTEdEtHgKBg"
  }
 ]
