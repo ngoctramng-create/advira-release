@@ -1,15 +1,15 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-12-04T01:24:57",
+  "time": "2026-12-06T05:31:02",
   "docs": [
    {
-    "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
-    "title": "Hướng dẫn bản cập nhật 04/12/2026",
-    "desc": "Quét nhanh song song, sửa lỗi từ máy khách, thêm ảnh cho khoá sản phẩm, Nối BM rõ ràng hơn, Học viện 3.2",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
-    "size": 113829,
-    "date": "2026-12-04T01:19:36",
+    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
+    "title": "Hướng dẫn Nối BM tự động và Quản trị BM (chi tiết)",
+    "desc": "Tạo app Meta, bật quyền, lấy App ID / App Secret / token, nối BM, đồng bộ Page mới, 🧩 Quản trị BM: kiểm tra BM, nhóm tài sản, cấp quyền Page hàng loạt, bảng lỗi thường gặp",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
+    "size": 306421,
+    "date": "2026-12-05T10:03:25",
     "eds": [
      "PRO",
      "MINI",
@@ -17,12 +17,12 @@
     ]
    },
    {
-    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "title": "Hướng dẫn Nối BM tự động và tạo token",
-    "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "size": 203994,
-    "date": "2026-12-03T23:49:36",
+    "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
+    "title": "Hướng dẫn bản cập nhật 04/12/2026",
+    "desc": "Quét nhanh song song, sửa lỗi từ máy khách, thêm ảnh cho khoá sản phẩm, Nối BM rõ ràng hơn, Học viện 3.2",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
+    "size": 113829,
+    "date": "2026-12-04T01:19:36",
     "eds": [
      "PRO",
      "MINI",
@@ -293,19 +293,19 @@
     ]
    }
   ],
-  "sig": "-Qt62upWs3k03orD8gQ6HuJExbpzGfyf2trUIHwg7vZl1uAZA1Bw8uIV1yTGlSZBfOS3mBJRik--PaFHgkbWCQ"
+  "sig": "-qxzhSwwk__zsIMqkoD3obzRBJGoON2ERqtmUxBeRru2brsTifXAMpeEdZeBSm1UF5gfS6xrnlv2LZh1cOhPAA"
  },
  {
   "ed": "Mini",
-  "time": "2026-12-04T01:24:57",
+  "time": "2026-12-06T05:31:02",
   "docs": [
    {
-    "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
-    "title": "Hướng dẫn bản cập nhật 04/12/2026",
-    "desc": "Quét nhanh song song, sửa lỗi từ máy khách, thêm ảnh cho khoá sản phẩm, Nối BM rõ ràng hơn, Học viện 3.2",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
-    "size": 113829,
-    "date": "2026-12-04T01:19:36",
+    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
+    "title": "Hướng dẫn Nối BM tự động và Quản trị BM (chi tiết)",
+    "desc": "Tạo app Meta, bật quyền, lấy App ID / App Secret / token, nối BM, đồng bộ Page mới, 🧩 Quản trị BM: kiểm tra BM, nhóm tài sản, cấp quyền Page hàng loạt, bảng lỗi thường gặp",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
+    "size": 306421,
+    "date": "2026-12-05T10:03:25",
     "eds": [
      "PRO",
      "MINI",
@@ -313,12 +313,12 @@
     ]
    },
    {
-    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "title": "Hướng dẫn Nối BM tự động và tạo token",
-    "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "size": 203994,
-    "date": "2026-12-03T23:49:36",
+    "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
+    "title": "Hướng dẫn bản cập nhật 04/12/2026",
+    "desc": "Quét nhanh song song, sửa lỗi từ máy khách, thêm ảnh cho khoá sản phẩm, Nối BM rõ ràng hơn, Học viện 3.2",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
+    "size": 113829,
+    "date": "2026-12-04T01:19:36",
     "eds": [
      "PRO",
      "MINI",
@@ -589,19 +589,19 @@
     ]
    }
   ],
-  "sig": "DhyuW5e9CgNMzxllXDcZslc-jhPk4o4sFXONpbAXwkKS-dfvbWUm7vz8KZXHTWIpMnHdXFaEdgY-qntDkVgYCw"
+  "sig": "tMZgunVrRFoRfooZ_x8wjQkTlYHuYCtCuhg7s4jvEq_5a9msxbWtsGBczf_Ku8_6RpYzv1YLxu315UZ9-EVeDg"
  },
  {
   "ed": "API",
-  "time": "2026-12-04T01:24:57",
+  "time": "2026-12-06T05:31:02",
   "docs": [
    {
-    "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
-    "title": "Hướng dẫn bản cập nhật 04/12/2026",
-    "desc": "Quét nhanh song song, sửa lỗi từ máy khách, thêm ảnh cho khoá sản phẩm, Nối BM rõ ràng hơn, Học viện 3.2",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
-    "size": 113829,
-    "date": "2026-12-04T01:19:36",
+    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
+    "title": "Hướng dẫn Nối BM tự động và Quản trị BM (chi tiết)",
+    "desc": "Tạo app Meta, bật quyền, lấy App ID / App Secret / token, nối BM, đồng bộ Page mới, 🧩 Quản trị BM: kiểm tra BM, nhóm tài sản, cấp quyền Page hàng loạt, bảng lỗi thường gặp",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
+    "size": 306421,
+    "date": "2026-12-05T10:03:25",
     "eds": [
      "PRO",
      "MINI",
@@ -609,12 +609,12 @@
     ]
    },
    {
-    "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "title": "Hướng dẫn Nối BM tự động và tạo token",
-    "desc": "Lấy App ID, App Secret, token quản trị BM, bật quyền app, chuyển Chính thức, tạo người dùng hệ thống, bảng lỗi thường gặp",
-    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Noi-BM-tu-dong-va-tao-token-03-12-2026.pdf",
-    "size": 203994,
-    "date": "2026-12-03T23:49:36",
+    "id": "ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
+    "title": "Hướng dẫn bản cập nhật 04/12/2026",
+    "desc": "Quét nhanh song song, sửa lỗi từ máy khách, thêm ảnh cho khoá sản phẩm, Nối BM rõ ràng hơn, Học viện 3.2",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-04-12-2026.pdf",
+    "size": 113829,
+    "date": "2026-12-04T01:19:36",
     "eds": [
      "PRO",
      "MINI",
@@ -885,6 +885,6 @@
     ]
    }
   ],
-  "sig": "2dgkVxUj-_ilDAgrKX2ryjxckoJTeVlM6Sp4UROg16qlZMcLvZUxozUEdgmLLYHCRXnm4SIO0t9f5ekL2D9XAQ"
+  "sig": "D_-o1m_pQw5VzzPyTjKlWHX9RM30kdbptqChiqAV6HQ9uxfn30mtdEbwvHtRY9LiQpnK6IwcGwJmkCxqHr4LDw"
  }
 ]
