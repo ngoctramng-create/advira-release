@@ -1,7 +1,7 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-12-08T16:31:22",
+  "time": "2026-12-08T16:31:28",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
@@ -9,9 +9,10 @@
     "desc": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
     "size": 399808,
-    "date": "2026-12-08T16:31:17",
+    "date": "2026-12-08T16:31:28",
     "eds": [
-     "PRO"
+     "PRO",
+     "MINI"
     ]
    },
    {
@@ -304,11 +305,11 @@
     ]
    }
   ],
-  "sig": "G5H1BSm2v08lwHmKqPHQMusAx6qN8fbO6Mcea1tTYQjYhSRn8nODXIBP7xjuRZvUorqprb1nLwtYugU4NMm_Ag"
+  "sig": "keT7nECPHztNoN7zDJF8cr2W7L2Q8rdnvAkWcfii1WkKDuB0h4klRJPAbOPMOKB7QEmIPGkwCrQMTv2jyhiqAA"
  },
  {
   "ed": "Mini",
-  "time": "2026-12-08T16:31:22",
+  "time": "2026-12-08T16:31:28",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
@@ -316,9 +317,10 @@
     "desc": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
     "size": 399808,
-    "date": "2026-12-08T16:31:17",
+    "date": "2026-12-08T16:31:28",
     "eds": [
-     "PRO"
+     "PRO",
+     "MINI"
     ]
    },
    {
@@ -611,11 +613,11 @@
     ]
    }
   ],
-  "sig": "3YDKiBxsnRVH6dRMBOqZsHY6RNCcIdP6fmfiW8t9cfWrWhzrQIunH44OVg1zSiGwwz2z7G9IGjMNl5uqehHkDA"
+  "sig": "ckuXYzzqxrOjC8XCiX9je0t1okfhCaOgr1enYqHtgM94jKjPKb8TJ3CYmu2_9kfV--gfHtsko_rb2reAnJChBA"
  },
  {
   "ed": "API",
-  "time": "2026-12-08T16:31:22",
+  "time": "2026-12-08T16:31:28",
   "docs": [
    {
     "id": "ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
@@ -623,9 +625,10 @@
     "desc": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
     "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
     "size": 399808,
-    "date": "2026-12-08T16:31:17",
+    "date": "2026-12-08T16:31:28",
     "eds": [
-     "PRO"
+     "PRO",
+     "MINI"
     ]
    },
    {
@@ -918,6 +921,6 @@
     ]
    }
   ],
-  "sig": "gTWoDKZ3AfByIOOhW-aCrK8DGcOGNKIg8DNFUILohHzfpOi6ym-PFQHuAhizTu9EJ0JTSQepv6OAzzy4SMWHDQ"
+  "sig": "idmuljgevDhwPEe0iIejg4S_Ym_HUDNOPWx7JYho5KK3howxwdyCVoLcfmtSW-1_OEGARmDQFax50D8XMaIpAw"
  }
 ]
