@@ -1,8 +1,19 @@
 [
  {
   "ed": "PRO",
-  "time": "2026-12-06T05:31:02",
+  "time": "2026-12-08T16:31:22",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "title": "Quản lý tài khoản dựng video bằng Claude (bản PRO, từ bản sau 08/12/2026)",
+    "desc": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "size": 399808,
+    "date": "2026-12-08T16:31:17",
+    "eds": [
+     "PRO"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
     "title": "Hướng dẫn Nối BM tự động và Quản trị BM (chi tiết)",
@@ -293,12 +304,23 @@
     ]
    }
   ],
-  "sig": "-qxzhSwwk__zsIMqkoD3obzRBJGoON2ERqtmUxBeRru2brsTifXAMpeEdZeBSm1UF5gfS6xrnlv2LZh1cOhPAA"
+  "sig": "G5H1BSm2v08lwHmKqPHQMusAx6qN8fbO6Mcea1tTYQjYhSRn8nODXIBP7xjuRZvUorqprb1nLwtYugU4NMm_Ag"
  },
  {
   "ed": "Mini",
-  "time": "2026-12-06T05:31:02",
+  "time": "2026-12-08T16:31:22",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "title": "Quản lý tài khoản dựng video bằng Claude (bản PRO, từ bản sau 08/12/2026)",
+    "desc": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "size": 399808,
+    "date": "2026-12-08T16:31:17",
+    "eds": [
+     "PRO"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
     "title": "Hướng dẫn Nối BM tự động và Quản trị BM (chi tiết)",
@@ -589,12 +611,23 @@
     ]
    }
   ],
-  "sig": "tMZgunVrRFoRfooZ_x8wjQkTlYHuYCtCuhg7s4jvEq_5a9msxbWtsGBczf_Ku8_6RpYzv1YLxu315UZ9-EVeDg"
+  "sig": "3YDKiBxsnRVH6dRMBOqZsHY6RNCcIdP6fmfiW8t9cfWrWhzrQIunH44OVg1zSiGwwz2z7G9IGjMNl5uqehHkDA"
  },
  {
   "ed": "API",
-  "time": "2026-12-06T05:31:02",
+  "time": "2026-12-08T16:31:22",
   "docs": [
+   {
+    "id": "ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "title": "Quản lý tài khoản dựng video bằng Claude (bản PRO, từ bản sau 08/12/2026)",
+    "desc": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
+    "url": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "size": 399808,
+    "date": "2026-12-08T16:31:17",
+    "eds": [
+     "PRO"
+    ]
+   },
    {
     "id": "ADVIRA-Huong-dan-Noi-BM-tu-dong-va-Quan-tri-BM-05-12-2026.pdf",
     "title": "Hướng dẫn Nối BM tự động và Quản trị BM (chi tiết)",
@@ -885,6 +918,6 @@
     ]
    }
   ],
-  "sig": "D_-o1m_pQw5VzzPyTjKlWHX9RM30kdbptqChiqAV6HQ9uxfn30mtdEbwvHtRY9LiQpnK6IwcGwJmkCxqHr4LDw"
+  "sig": "gTWoDKZ3AfByIOOhW-aCrK8DGcOGNKIg8DNFUILohHzfpOi6ym-PFQHuAhizTu9EJ0JTSQepv6OAzzy4SMWHDQ"
  }
 ]
