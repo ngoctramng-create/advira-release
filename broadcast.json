@@ -1,11 +1,28 @@
 [
   {
+    "id": "20261208163138",
+    "time": "2026-12-08T16:31:38",
+    "title": "📚 Tài liệu mới: Quản lý tài khoản dựng video bằng Claude (bản PRO, từ bản sau 08/12/2026)",
+    "body": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
+    "link": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "sig": "Pqa7qLORa3Rr4mulAmreu3fDXTXP1UrwihzJBWbsLQ5Ahpq2ge8In45ee6FhEFptBKM-_D53oPRujyF-vquyBQ"
+  },
+  {
     "id": "20261203152742",
     "time": "2026-12-03T15:27:42",
     "title": "📚 Tài liệu mới: Hướng dẫn bản cập nhật 03/12/2026: Tình báo quảng cáo, E-commerce, Tự Reset Muse, Bảo mật",
     "body": "Có ảnh chụp màn hình. Ra-đa 4 nguồn thêm tab Tình báo (mẫu nóng, vòng đời mẫu, nhịp thị trường, soi đối thủ, ADN mẫu, cơ hội từ khoá, báo cáo tuần) và tab E-commerce (soi landing và ưu đãi, hook 3 giây đầu, dòng thời gian đối thủ, ma trận nước, brief AI, bản địa hoá). Công Xưởng tự Reset Muse khi lỗi liên tiếp. Trang Bảo mật: khoá key bằng mã hoá Windows, nhật ký thao tác, xoá sạch dữ liệu nhạy cảm.\nBản PRO 2026.1203.1408 / Mini 2026.1203.1425: Tình báo Ra-đa, E-commerce, Tự Reset Muse, Bảo mật. Cập nhật ở chân menu trái.",
     "link": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
     "sig": "s28uz_F47hUsboJBfJYfcrUq8aazkQwc-Ds4EoWFrKB-SMOn6VikPyhZoAi51i9P8-UPEdGFqtVJMcb6I52VAg"
+  },
+  {
+    "id": "20261208163138",
+    "time": "2026-12-08T16:31:38",
+    "title": "📚 Tài liệu mới: Quản lý tài khoản dựng video bằng Claude (bản PRO, từ bản sau 08/12/2026)",
+    "body": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
+    "link": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "sig": "h5U4jbghZIcCLAT1O7Qtmqs85Libm5L98IOD9OcKYfLrVyahSMzztD2liPi3LjeQku2CfaLrpXzuMibLU3cOAQ",
+    "ed": "Mini"
   },
   {
     "id": "20261203152742",
@@ -15,6 +32,15 @@
     "link": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-ban-cap-nhat-03-12-2026.pdf",
     "sig": "hawWMIOURP5FMSYzZQBeySLnRk2wgnoDpoSFgikUYFy8-pl8x-gR5L9Ldih-08UO-rSEnb3G0l-qTNEvT7P7BQ",
     "ed": "Mini"
+  },
+  {
+    "id": "20261208163138",
+    "time": "2026-12-08T16:31:38",
+    "title": "📚 Tài liệu mới: Quản lý tài khoản dựng video bằng Claude (bản PRO, từ bản sau 08/12/2026)",
+    "body": "Nhờ Claude xem, bật / tạm nghỉ, kiểm phiên, nhận việc lại, kiểm IP proxy, mở Chrome để tự đăng nhập; nạp cookie từ file trên máy (AI không thấy cookie); quản lý kho Muse API: gỡ proxy chết, chuyển tài khoản từ Công Xưởng hoặc file acc. Có quy trình mẫu, bảo mật và bảng lỗi (SOCKS 0x01, fail_ip_registry_not_found).",
+    "link": "https://raw.githubusercontent.com/ngoctramng-create/advira-release/main/docs/ADVIRA-Huong-dan-Claude-quan-ly-tai-khoan-08-12-2026.pdf",
+    "sig": "hKae--OO0HXQgPkDuR_t2ghPRmT5Bczmf0hEyXLgGfRH_qdnZsMhtuTLgxIKyk8wAfueYu1GB8J_IH1F0Ze_CA",
+    "ed": "API"
   },
   {
     "id": "20261203152742",
